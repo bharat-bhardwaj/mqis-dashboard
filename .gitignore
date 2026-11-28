@@ -1,0 +1,6 @@
+manufacturing_detection.venv/
+__pycache__/
+*.pyc
+defects.db
+.ipynb_checkpoints/
+.streamlit/secrets.toml

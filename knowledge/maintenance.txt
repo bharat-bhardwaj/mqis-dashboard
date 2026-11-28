@@ -1,0 +1,8 @@
+Press tooling and dies: inspect every 5000 cycles, replace every 10000 cycles.
+Feeder bowl alignment: check weekly, recalibrate if flip defect rate exceeds 2%.
+Conveyor belt surface: clean every shift, inspect for debris and sharp edges daily.
+Furnace temperature calibration: verify daily, recalibrate if color defect rate exceeds 1%.
+Cooling fluid quality: test weekly, replace monthly.
+Guide rails: inspect for wear every 500 hours, replace when visible grooves appear.
+If bent defect rate exceeds 5% pause the press line immediately for die inspection.
+If color defects appear in clusters of 3 or more consecutive nuts quarantine the entire batch.

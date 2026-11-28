@@ -1,0 +1,8 @@
+Acceptable rejection rate: below 5 percent. Production continues normally.
+Warning threshold: 5 to 10 percent. Supervisor review required but production continues.
+Critical threshold: above 10 percent. Line must be paused before next shift.
+
+Bent defects are always high severity regardless of count. Even one bent defect triggers press inspection.
+Color defects appearing in groups of 3 or more consecutive items indicate batch problem. Quarantine batch immediately.
+Flip defects below 3 percent are acceptable as feeder bowl tolerance. Above 3 percent recalibrate immediately.
+Scratch defects below 5 percent are within tolerance for non-critical assemblies.

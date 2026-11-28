@@ -1,0 +1,7 @@
+streamlit==1.61.1
+opencv-python-headless==5.0.0.93
+pandas==3.0.5
+pillow==12.3.0
+chromadb==1.5.9
+requests==2.34.2
+

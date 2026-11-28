@@ -1,0 +1,7 @@
+Bent defects in metal nuts are caused by excessive press force during stamping, worn die tooling, or improper handling during conveyor transfer. A bent nut cannot be used in assembly and must be scrapped. Inspect press force calibration and die condition immediately. Replace dies every 10,000 cycles.
+
+Color defects in metal nuts indicate surface oxidation, incorrect heat treatment temperature, or contaminated cooling fluid. Check furnace temperature calibration and cooling fluid quality. Color defects may indicate a bad material batch — quarantine and check batch certificate.
+
+Flip defects mean the nut is incorrectly oriented on the conveyor. This is caused by vibration misalignment in the feeder bowl or conveyor belt speed inconsistency. Inspect feeder bowl alignment and belt tension. No material damage — flipped nuts can be reoriented and re-inspected.
+
+Scratch defects are caused by metal debris on the conveyor surface, contact with worn guide rails, or rough handling during transfer. Inspect conveyor surface and guide rails for sharp edges. Clean conveyor belt surface. Minor scratches below 0.5mm depth are within tolerance for non-critical assemblies.
